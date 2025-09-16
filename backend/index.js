@@ -18,6 +18,10 @@ const PORT = process.env.PORT || 3500;
 //Muslim
 const criteriaRoutes = require('./routes/criteria');
 const countryRoutes = require("./routes/Country");
+const blogRoutes = require("./routes/blog");
+const blogCategoryRoutes = require("./routes/blogCategory");
+const newsCategoryRoutes = require('./routes/newsCategory');
+const newsRoutes = require('./routes/news');
 
 // CORS Configuration
 const corsOptions = {
@@ -48,7 +52,10 @@ app.use("/api/events", eventRoutes);
 //Muslim
 app.use('/api/criterias', criteriaRoutes);
 app.use("/api/countries", countryRoutes);
-
+app.use("/api/blogs", blogRoutes);
+app.use("/api/blog-categories", blogCategoryRoutes);
+app.use('/api/news-categories', newsCategoryRoutes);
+app.use('/api/news', newsRoutes);
 
 // DB Connection
 connectDB();

@@ -17,7 +17,10 @@ import {
   FiGlobe,
   FiCalendar,
   FiFlag,
+  FiEdit,
+  FiBookOpen,
 } from "react-icons/fi";
+
 
 import axios from "axios";
 import { toast } from "react-hot-toast";
@@ -89,6 +92,26 @@ const Sidebar = ({
         { name: "Modify & List Ctiterias ", component: "modifyListCtiterias" },
         { name: "Country Create ", component: "createCountry" },
         { name: "Modify Country ", component: "modifyCountry" },
+      ],
+    },
+    {
+      name: "Blog",
+      icon: <FiEdit />,
+      children: [
+        { name: "Blog Category ", component: "categoryBlog" },
+        { name: "Modify Blog Category ", component: "modifyBlogCategory" },
+        { name: "Blog Create ", component: "createBlog" },
+        { name: "Modify Blog ", component: "modifyBlog" },
+      ],
+    },
+    {
+      name: "News",
+      icon: <FiBookOpen />,
+      children: [
+        { name: "News Category ", component: "categoryNews" },
+        { name: "Modify News Category ", component: "modifyNewsCategory" },
+        { name: "News Create ", component: "createNews" },
+        { name: "Modify News ", component: "modifyNews" },
       ],
     },
     {
